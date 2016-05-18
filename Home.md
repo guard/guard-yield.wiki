@@ -1,6 +1,8 @@
 Welcome to the guard-yield wiki!
 
-Feel free to share tips and examples.
+Feel free to share your own `Guard::Yield` tips and examples.
+
+### Simple "Guard-RuboCop" example
 
 For starters, here's a quick ad-hoc "Guard Plugin" based on a single method (proc):
 
